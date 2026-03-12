@@ -4,7 +4,7 @@ pytest-asyncio
 pytest-mock
 httpx
 flake8
-black==24.8.0
+black==26.3.1
 mypy
 types-requests
 pydantic
